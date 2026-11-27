@@ -1,7 +1,7 @@
 # 💫 About Me
 Hi, I'm Ramguhan! 
 
-🛡️ **Network Security Engineer | Network Enthusiast** 🌐
+🛡️ **Network Security Engineer 🌐
 
 I am passionate about building secure, resilient network infrastructures and defending against evolving cyber threats. My primary focus is bridging the gap between robust enterprise network engineering and proactive security measures.
 
